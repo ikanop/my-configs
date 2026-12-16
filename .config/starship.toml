@@ -1,0 +1,21 @@
+# Starship configuration file
+format = "$username$directory$git_branch$git_status\n$character"
+
+[username]
+show_always = true
+format = "[$user@](bold)"
+
+[directory]
+truncation_length = 0
+truncate_to_repo = false
+format = "[$path](bold) "
+style = "bold"
+
+[git_branch]
+symbol = ""
+format = "[on $branch](bold #cba6f7)"
+
+[character]
+success_symbol = '[╰─➤](bold #a6e3a1)'
+error_symbol = '[╰─➤](bold #f38ba8)'
+vimcmd_symbol = '[╰─➤](bold #89b4fa)'
