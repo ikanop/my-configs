@@ -20,7 +20,14 @@ if status is-interactive
     abbr -a gc 'git commit'
     abbr -a gp 'git push'
     abbr -a gl 'git log --oneline'
+    abbr -a gpm 'git push -u origin main'
 
     abbr -a update 'sudo pacman -Syu'
     abbr -a reload 'source ~/.config/fish/config.fish'
+    test -f ~/.config/fish/secrets.fish; and source ~/.config/fish/secrets.fish
 end
+
+function pingme
+    curl -d "$argv" ntfy.sh/$NTFY_TOPIC
+end
+funcsave pingme
